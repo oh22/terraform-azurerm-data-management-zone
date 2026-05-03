@@ -12,7 +12,7 @@ terraform {
     }
     databricks = {
       source  = "databricks/databricks"
-      version = "1.62.0"
+      version = "1.114.2"
     }
     time = {
       source  = "hashicorp/time"
